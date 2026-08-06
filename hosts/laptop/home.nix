@@ -41,7 +41,6 @@
     "hypr".source = ./.dotfiles/.config/hypr;
     # "systemd".source = ./.dotfiles/.config/systemd;
     "wofi".source = ./.dotfiles/.config/wofi;
-    "discord".source = ./.dotfiles/.config/discord;
     "helix".source = ./.dotfiles/.config/helix;
     "kitty".source = ./.dotfiles/.config/kitty;
     "fontconfig".source = ./.dotfiles/.config/fontconfig;
