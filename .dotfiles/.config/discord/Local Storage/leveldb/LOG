@@ -1,6 +1,0 @@
-2026/08/05-11:05:11.374 5231 Reusing MANIFEST /home/rain/.config/discord/Local Storage/leveldb/MANIFEST-000001
-2026/08/05-11:05:11.392 5231 Recovering log #7
-2026/08/05-11:05:11.393 5231 Reusing old log /home/rain/.config/discord/Local Storage/leveldb/000007.log 
-2026/08/05-11:10:28.043 521a Level-0 table #11: started
-2026/08/05-11:10:28.129 521a Level-0 table #11: 2126048 bytes OK
-2026/08/05-11:10:28.133 521a Delete type=0 #7
