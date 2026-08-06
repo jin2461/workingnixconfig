@@ -77,7 +77,7 @@ ZSH_THEME="powerlevel10k/powerlevel10k"
 # Custom plugins may be added to $ZSH_CUSTOM/plugins/
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
-plugins=(git zsh-autosuggestions zsh-syntax-highlighting)
+plugins=(zsh-autosuggestions zsh-syntax-highlighting)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -125,8 +125,8 @@ alias pin="python3 /home/rain/program/pinging/use.py"
 eval "$(zoxide init zsh)"
 alias cd="z"
 alias cdi="zi"
-alias reb="sudo nixos-rebuild switch --flake /etc/nixos#laptop"
+alias reb="sudo nixos-rebuild switch --flake /etc/nixos#pc"
 alias st="start-hyprland"
 alias con="sudo /run/current-system/sw/bin/hx /etc/nixos/hosts/laptop/configuration.nix"
 alias fl="cd /etc/nixos/"
-alias co="cd /etc/nixos/hosts/laptop"
+alias co="cd /etc/nixos/hosts/pc"
