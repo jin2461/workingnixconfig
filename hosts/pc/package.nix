@@ -1,0 +1,41 @@
+{lib, config, pkgs, ...}:
+
+{
+  environment.systemPackages = with pkgs; [
+  gearlever
+  wget
+  cheese
+  wl-clipboard
+  zoom-us
+  p7zip
+  hyfetch
+  kdePackages.dolphin
+  btop
+  vulkan-tools
+  vulkan-loader
+  wine
+  sqlite
+  libGL
+  zip
+  unzip
+  blueman
+  swaynotificationcenter
+  pavucontrol
+	helix
+	wireguard-tools
+	hyprlock
+	discord-canary
+	grim
+	slurp
+	wofi
+	steam
+	git
+	kitty
+	stow
+	zsh
+	zoxide
+	firefox
+	hyprpaper
+	hyprcursor
+  ];
+}
