@@ -39,9 +39,14 @@
   };
 
   nix.settings.experimental-features = [ "nix-command" "flakes"];
+  boot.supportedFilesystems.exfat = true;
+  services.udisks2.enable = true;
+  services.tailscale.enable = true;
+  programs.ydotool.enable = true;
   
   # Enable networking
   networking.networkmanager.enable = true;
+  hardware.xone.enable = true;
 
   # Set your time zone.
   time.timeZone = "America/New_York";
@@ -99,6 +104,7 @@
 };
 
   programs.zsh.enable = true;
+  programs.steam.enable = true;
 
   users.extraUsers.rain = {
     shell = pkgs.zsh;
