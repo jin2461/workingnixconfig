@@ -105,8 +105,18 @@ hl.config({
     },
 
     decoration = {
+        wobble = {
+            enabled = false,
+            mesh = 32,
+            stiffness = 350,
+            damping = 30,
+            mass = 0.5,
+            intensity = 0.5,
+            value_epsilon = 0.25,
+            velocity_epsilon = 2,
+        },
         rounding       = 0,
-        rounding_power = 0,
+        rounding_power = 1,
 
         -- Change transparency of focused and unfocused windows
         active_opacity   = 1.0,
